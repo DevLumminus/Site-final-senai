@@ -1,0 +1,19 @@
+.custom-navbar {
+  background-color: #0056b3 !important; /* azul */
+}
+
+.custom-navbar .nav-link,
+.custom-navbar .navbar-brand {
+  color: #fff !important; /* links brancos */
+}
+
+/* 🔵 Escurecer o link ao passar o mouse */
+.custom-navbar .nav-link:hover {
+  color: #cccccc !important;      /* muda a cor do texto, opcional */
+  border-radius: 4px;              /* deixa o efeito mais bonito */
+}
+
+.logo-img {
+  height: 70px; /* tamanho recomendado */
+  margin-right: 10px;
+}
